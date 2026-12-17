@@ -7,8 +7,8 @@ description: >-
   Använd när läraren vill att något ska följa Teknikcolleges grafiska profil,
   marknadsföra en Teknikcollege-utbildning eller använda Teknikcolleges färger
   och logotyp.
-version: 1.0.0
-updated: 2026-11-07
+version: 1.1.0
+updated: 2026-12-17
 owner: Kenneth Frantzen
 ---
 
@@ -55,9 +55,17 @@ höjden av bokstäverna i ”COLLEGE”.
 
 ## Logotyp
 
-- Använd alltid originalfiler från Tcportalen (www.tcportalen.se) eller regional
-  processledare. Tillverka aldrig logotypen själv. Saknas filen: lämna
-  platshållaren ”[Teknikcolleges logotyp]”.
+- Använd alltid originalfilerna. Tillverka aldrig logotypen själv.
+- För Teknikcollege Stenungsund finns logotyperna i `assets/`:
+  - [tc-s_officiell.svg](assets/tc-s_officiell.svg) – färg, på vit eller ljus botten. Förstahandsvalet.
+  - [tc-s_w_officiell.svg](assets/tc-s_w_officiell.svg) – vit, på färgad eller mörk botten.
+  - [tc-s_bw_officiell.svg](assets/tc-s_bw_officiell.svg) – svart, för svartvitt tryck.
+  - [tc-s.png](assets/tc-s.png) – färg som PNG, för program som inte klarar SVG.
+  - [attc-s_frilagd.svg](assets/attc-s_frilagd.svg) – bara texten ”@tcstenungsund”, till
+    exempel som avsändare i sidfot eller på sociala medier.
+  - [tc-s_crown_w.svg](assets/tc-s_crown_w.svg) – bara kronan, som dekor (se nedan).
+- Andra Teknikcollege-orter hämtar sina filer från Tcportalen (www.tcportalen.se) eller
+  regional processledare. Saknas filen: lämna platshållaren ”[Teknikcolleges logotyp]”.
 - Två versioner: färg och svartvit. Den färgade logotypen får inte ligga på svart
   eller färgad platta – använd då den vita.
 - Minsta bredd 15 mm (10 mm bara på små profilprodukter som pennor).
@@ -68,6 +76,8 @@ höjden av bokstäverna i ”COLLEGE”.
 - Kronan får användas som dekor (beskuren, förstorad, utfallande) i gråskala, vit
   eller logotypfärgerna – men beskärs aldrig samtidigt upptill och nedtill eller på
   båda sidor, och står aldrig ensam utan logotypen.
+- För Teknikcollege Stenungsund är kronan [tc-s_crown_w.svg](assets/tc-s_crown_w.svg),
+  vit. Byt färg genom att ändra `fill` i SVG-filen, inom reglerna ovan.
 
 ## Tonläge och innehåll
 
@@ -101,4 +111,5 @@ höjden av bokstäverna i ”COLLEGE”.
 
 ## CHANGELOG
 
+- 2026-12-17 – 1.1.0: Teknikcollege Stenungsunds logotyper och krona i `assets/`.
 - 2026-11-07 – 1.0.0: Första versionen, utifrån Teknikcolleges grafiska profil (2022).
